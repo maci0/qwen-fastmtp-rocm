@@ -1,4 +1,9 @@
-# qwen-fastmtp-rocm
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img src="docs/logo-light.svg" alt="qwen-fastmtp-rocm" width="480">
+  </picture>
+</h1>
 
 Reproducible recipe and build configuration for running Qwen 3.8 27B with HauhauCS FastMTP speculative decoding on AMD Radeon RX 7900 XTX (24 GB) under ROCm.
 
